@@ -1,0 +1,1 @@
+{"level":50,"time":"2026-07-15T12:09:41.549Z","pid":18188,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/roles?page=1&limit=100&sortBy=id&sortOrder=ASC&search=","ip":"::1"}

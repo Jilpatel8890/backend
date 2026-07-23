@@ -1,0 +1,87 @@
+{"level":30,"time":"2026-06-24T05:13:28.056Z","pid":17140,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":40,"time":"2026-06-24T05:13:28.244Z","pid":17140,"hostname":"SITPC0423","module":"auth","event":"OTP_EXPIRED","userId":1}
+{"level":50,"time":"2026-06-24T05:13:28.261Z","pid":17140,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/auth/verify-otp","ip":"::1","statusCode":500,"message":"OTP expired","stack":"Error: OTP expired\n    at AuthService.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\authService.ts:190:13)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at AuthController.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\authController.ts:65:22)"}
+{"level":30,"time":"2026-06-24T05:13:43.712Z","pid":17140,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T05:13:47.545Z","pid":17140,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T05:13:59.646Z","pid":17140,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T05:14:04.667Z","pid":17140,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T05:14:25.095Z","pid":17140,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":40,"time":"2026-06-24T05:14:25.266Z","pid":17140,"hostname":"SITPC0423","module":"auth","event":"INVALID_OTP","userId":1}
+{"level":50,"time":"2026-06-24T05:14:25.266Z","pid":17140,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/auth/verify-otp","ip":"::1","statusCode":500,"message":"Invalid OTP","stack":"Error: Invalid OTP\n    at AuthService.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\authService.ts:176:13)\n    at AuthController.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\authController.ts:65:22)"}
+{"level":30,"time":"2026-06-24T05:17:19.016Z","pid":9632,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":40,"time":"2026-06-24T05:17:19.205Z","pid":9632,"hostname":"SITPC0423","module":"auth","event":"INVALID_OTP","userId":1}
+{"level":50,"time":"2026-06-24T05:17:19.217Z","pid":9632,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/auth/verify-otp","ip":"::1","statusCode":500,"message":"Invalid OTP","stack":"Error: Invalid OTP\n    at AuthService.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\authService.ts:177:13)\n    at AuthController.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\authController.ts:65:22)"}
+{"level":30,"time":"2026-06-24T05:17:36.930Z","pid":9632,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-24T05:17:37.104Z","pid":9632,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T05:17:55.492Z","pid":9632,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/logout","ip":"::1"}
+{"level":30,"time":"2026-06-24T05:17:55.662Z","pid":9632,"hostname":"SITPC0423","module":"auth","event":"LOGOUT_SUCCESS","userId":1}
+{"level":30,"time":"2026-06-24T05:27:49.560Z","pid":9632,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/shorten","ip":"::1"}
+{"level":50,"time":"2026-06-24T05:27:49.649Z","pid":9632,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/shorten","ip":"::1","statusCode":409,"message":"Short URL already exists for this URL","stack":"Error: Short URL already exists for this URL\n    at ShortUrlService.createShortUrl (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\shortUrlService.ts:30:17)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at ShortUrlController.createShortUrl (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\shortUrlController.ts:23:9)"}
+{"level":30,"time":"2026-06-24T06:35:37.606Z","pid":5540,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T06:35:43.535Z","pid":5540,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T10:51:35.493Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T10:51:39.429Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T10:52:12.477Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":40,"time":"2026-06-24T10:52:12.748Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"INVALID_OTP","userId":1}
+{"level":50,"time":"2026-06-24T10:52:12.761Z","pid":2928,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/auth/verify-otp","ip":"::1","statusCode":500,"message":"Invalid OTP","stack":"Error: Invalid OTP\n    at AuthService.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\authService.ts:176:13)\n    at AuthController.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\authController.ts:66:22)"}
+{"level":30,"time":"2026-06-24T10:52:30.530Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-24T10:52:30.948Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T10:52:50.515Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=2&limit=2","ip":"::1"}
+{"level":50,"time":"2026-06-24T10:52:50.519Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=2&limit=2","ip":"::1"}
+{"level":30,"time":"2026-06-24T10:52:57.969Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=2&limit=2","ip":"::1"}
+{"level":30,"time":"2026-06-24T10:52:57.970Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=2&limit=2"}
+{"level":30,"time":"2026-06-24T10:53:40.268Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=name","ip":"::1"}
+{"level":30,"time":"2026-06-24T10:53:40.269Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=1&limit=5&sortby=name"}
+{"level":30,"time":"2026-06-24T10:54:46.386Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&roleId=2","ip":"::1"}
+{"level":30,"time":"2026-06-24T10:54:46.389Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=1&limit=5&roleId=2"}
+{"level":30,"time":"2026-06-24T10:55:12.202Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-06-24T10:55:12.207Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=1&limit=5&sortby=roleId"}
+{"level":30,"time":"2026-06-24T11:08:31.219Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:08:37.360Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:09:24.683Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:09:24.934Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:09:47.802Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-06-24T11:09:47.803Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:11:55.098Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:11:58.185Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:12:34.013Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:12:34.238Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:14:13.713Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:14:19.674Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:15:37.650Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:15:37.965Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:16:47.269Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:16:52.989Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:17:15.895Z","pid":2928,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:17:16.225Z","pid":2928,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:22:53.049Z","pid":13488,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:22:59.310Z","pid":13488,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:23:37.414Z","pid":13488,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:23:37.655Z","pid":13488,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:25:02.834Z","pid":13488,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:25:06.280Z","pid":13488,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:25:23.185Z","pid":13488,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:25:23.405Z","pid":13488,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:25:37.805Z","pid":13488,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:25:37.808Z","pid":13488,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=1&limit=5&sortby=roleId"}
+{"level":30,"time":"2026-06-24T11:32:20.219Z","pid":13488,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:32:20.220Z","pid":13488,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=1&limit=5&sortby=roleId"}
+{"level":30,"time":"2026-06-24T11:33:04.260Z","pid":13488,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?search=John%20Doe","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:33:04.260Z","pid":13488,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?search=John%20Doe"}
+{"level":30,"time":"2026-06-24T11:33:25.997Z","pid":13488,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?search=jilpat001@gmail.com","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:33:25.998Z","pid":13488,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?search=jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-24T11:36:11.240Z","pid":13488,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?isVerified=true","ip":"::1"}
+{"level":30,"time":"2026-06-24T11:36:11.241Z","pid":13488,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?isVerified=true"}
+{"level":30,"time":"2026-06-24T12:10:12.443Z","pid":13356,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":40,"time":"2026-06-24T12:10:12.600Z","pid":13356,"hostname":"SITPC0423","module":"auth","event":"LOGIN_FAILED_INVALID_PASSWORD","userId":1,"email":"jilpat001@gmail.com"}
+{"level":50,"time":"2026-06-24T12:10:12.631Z","pid":13356,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/auth/login","ip":"::1","statusCode":500,"message":"Invalid credentials","stack":"Error: Invalid credentials\n    at AuthService.login (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\authService.ts:96:13)\n    at AuthController.login (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\authController.ts:43:22)"}
+{"level":30,"time":"2026-06-24T12:19:27.300Z","pid":13132,"hostname":"SITPC0423","msg":"Test info message"}
+{"level":50,"time":"2026-06-24T12:19:27.301Z","pid":13132,"hostname":"SITPC0423","msg":"Test error message"}
+{"level":30,"time":"2026-06-24T12:20:33.439Z","pid":13412,"hostname":"SITPC0423","msg":"Test final info"}
+{"level":50,"time":"2026-06-24T12:20:33.440Z","pid":13412,"hostname":"SITPC0423","msg":"Test final error"}
+{"level":30,"time":"2026-06-24T12:20:45.420Z","pid":19276,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":40,"time":"2026-06-24T12:20:45.644Z","pid":19276,"hostname":"SITPC0423","module":"auth","event":"LOGIN_FAILED_INVALID_PASSWORD","userId":1,"email":"jilpat001@gmail.com"}
+{"level":50,"time":"2026-06-24T12:20:45.658Z","pid":19276,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/auth/login","ip":"::1","statusCode":500,"message":"Invalid credentials","stack":"Error: Invalid credentials\n    at AuthService.login (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\authService.ts:96:13)\n    at AuthController.login (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\authController.ts:43:22)"}
+{"level":30,"time":"2026-06-24T12:21:26.107Z","pid":19088,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":40,"time":"2026-06-24T12:21:26.233Z","pid":19088,"hostname":"SITPC0423","module":"auth","event":"LOGIN_FAILED_INVALID_PASSWORD","userId":1,"email":"jilpat001@gmail.com"}
+{"level":50,"time":"2026-06-24T12:21:26.263Z","pid":19088,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/auth/login","ip":"::1","statusCode":500,"message":"Invalid credentials","stack":"Error: Invalid credentials\n    at AuthService.login (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\authService.ts:96:13)\n    at AuthController.login (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\authController.ts:43:22)"}

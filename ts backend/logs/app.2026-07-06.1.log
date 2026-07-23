@@ -1,0 +1,5 @@
+{"level":30,"time":"2026-07-06T12:09:55.968Z","pid":16828,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/api/auth/signup","ip":"::1"}
+{"level":30,"time":"2026-07-06T12:14:32.027Z","pid":16828,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/api/auth/signup","ip":"::1"}
+{"level":30,"time":"2026-07-06T12:15:55.469Z","pid":16828,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/signup","ip":"::1"}
+{"level":30,"time":"2026-07-06T12:21:02.507Z","pid":16828,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/signup","ip":"::1"}
+{"level":30,"time":"2026-07-06T12:21:40.419Z","pid":16828,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/signup","ip":"::1"}

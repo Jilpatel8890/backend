@@ -1,0 +1,57 @@
+{"level":30,"time":"2026-06-22T10:08:26.274Z","pid":1832,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules","ip":"::1"}
+{"level":30,"time":"2026-06-22T10:08:26.279Z","pid":1832,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/modules"}
+{"level":30,"time":"2026-06-22T11:31:53.320Z","pid":1832,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/module","ip":"::1"}
+{"level":30,"time":"2026-06-22T11:43:04.891Z","pid":1832,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules","ip":"::1"}
+{"level":50,"time":"2026-06-22T11:43:04.900Z","pid":1832,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/modules","ip":"::1"}
+{"level":30,"time":"2026-06-22T12:03:33.091Z","pid":1832,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules","ip":"::1"}
+{"level":50,"time":"2026-06-22T12:03:33.092Z","pid":1832,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/modules","ip":"::1"}
+{"level":30,"time":"2026-06-22T12:07:18.415Z","pid":22264,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-22T12:07:24.719Z","pid":22264,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-22T12:11:24.662Z","pid":11188,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules","ip":"::1"}
+{"level":40,"time":"2026-06-22T12:11:24.663Z","pid":11188,"hostname":"SITPC0423","module":"auth","event":"AUTH_FAILED","reason":"AUTH_HEADER_MISSING","ip":"::1","method":"GET","url":"/modules"}
+{"level":30,"time":"2026-06-22T12:14:47.239Z","pid":11188,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":40,"time":"2026-06-22T12:14:47.386Z","pid":11188,"hostname":"SITPC0423","module":"auth","event":"OTP_EXPIRED","userId":1}
+{"level":50,"time":"2026-06-22T12:14:47.399Z","pid":11188,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/auth/verify-otp","ip":"::1","statusCode":500,"message":"OTP expired","stack":"Error: OTP expired\n    at AuthService.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\authService.ts:190:13)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at AuthController.verifyOtp (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\authController.ts:63:22)"}
+{"level":30,"time":"2026-06-22T12:14:54.655Z","pid":11188,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-22T12:14:58.810Z","pid":11188,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-22T12:15:18.800Z","pid":11188,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-22T12:15:18.938Z","pid":11188,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-23T06:20:11.340Z","pid":16512,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-23T06:20:17.148Z","pid":16512,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-23T06:20:43.928Z","pid":16512,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-23T06:20:44.156Z","pid":16512,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-23T06:21:41.313Z","pid":16512,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/users?page=2&limit=5","ip":"::1"}
+{"level":30,"time":"2026-06-23T06:21:41.314Z","pid":16512,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"POST","url":"/users?page=2&limit=5"}
+{"level":40,"time":"2026-06-23T06:21:41.429Z","pid":16512,"hostname":"SITPC0423","module":"audit","action":"CREATE_USER_FAILED","reason":"EMAIL_ALREADY_EXISTS","email":"jane.smith@example.com"}
+{"level":50,"time":"2026-06-23T06:21:41.440Z","pid":16512,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/users?page=2&limit=5","ip":"::1","statusCode":500,"message":"Email already exists","stack":"Error: Email already exists\n    at UserService.createUser (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\userService.ts:83:13)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at UserController.createUser (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\userController.ts:24:20)"}
+{"level":30,"time":"2026-06-23T06:21:46.563Z","pid":16512,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=2&limit=5","ip":"::1"}
+{"level":30,"time":"2026-06-23T06:21:46.564Z","pid":16512,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=2&limit=5"}
+{"level":30,"time":"2026-06-23T06:22:01.445Z","pid":16512,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5","ip":"::1"}
+{"level":30,"time":"2026-06-23T06:22:01.447Z","pid":16512,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=1&limit=5"}
+{"level":30,"time":"2026-06-23T06:22:31.146Z","pid":16512,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5","ip":"::1"}
+{"level":30,"time":"2026-06-23T06:22:31.147Z","pid":16512,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=1&limit=5"}
+{"level":30,"time":"2026-06-23T06:22:48.801Z","pid":16512,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=2","ip":"::1"}
+{"level":30,"time":"2026-06-23T06:22:48.801Z","pid":16512,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=1&limit=2"}
+{"level":30,"time":"2026-06-23T06:23:00.709Z","pid":16512,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=2&limit=2","ip":"::1"}
+{"level":30,"time":"2026-06-23T06:23:00.710Z","pid":16512,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?page=2&limit=2"}
+{"level":30,"time":"2026-06-23T07:23:08.125Z","pid":16512,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/shorten","ip":"::1"}
+{"level":30,"time":"2026-06-23T07:23:29.728Z","pid":15956,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/shorten","ip":"::1"}
+{"level":30,"time":"2026-06-23T07:50:22.689Z","pid":20364,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/shorten","ip":"::1"}
+{"level":30,"time":"2026-06-23T07:51:26.784Z","pid":20364,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/shorten","ip":"::1"}
+{"level":30,"time":"2026-06-23T07:51:42.006Z","pid":20364,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/5022f166","ip":"::1"}
+{"level":30,"time":"2026-06-23T07:51:54.808Z","pid":20364,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/5022f166","ip":"::1"}
+{"level":30,"time":"2026-06-23T07:52:05.400Z","pid":20364,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/5022f166","ip":"::1"}
+{"level":30,"time":"2026-06-23T07:52:20.941Z","pid":20364,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/5022f166","ip":"::1"}
+{"level":30,"time":"2026-06-23T07:52:29.264Z","pid":20364,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/5022f166","ip":"::1"}
+{"level":30,"time":"2026-06-23T08:16:25.054Z","pid":17576,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/shorten","ip":"::1"}
+{"level":30,"time":"2026-06-23T08:16:52.590Z","pid":20084,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/8e681ff5","ip":"::1"}
+{"level":30,"time":"2026-06-23T08:16:59.101Z","pid":20084,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/8e681ff5","ip":"::1"}
+{"level":30,"time":"2026-06-23T08:17:17.752Z","pid":20084,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/abc123","ip":"::1"}
+{"level":30,"time":"2026-06-23T08:17:18.023Z","pid":20084,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/favicon.ico","ip":"::1"}
+{"level":30,"time":"2026-06-23T08:17:28.784Z","pid":20084,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/shorten","ip":"::1"}
+{"level":30,"time":"2026-06-23T08:19:54.363Z","pid":19152,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/shorten","ip":"::1"}
+{"level":50,"time":"2026-06-23T08:19:54.497Z","pid":19152,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/shorten","ip":"::1","statusCode":409,"message":"Short URL already exists for this URL","stack":"Error: Short URL already exists for this URL\n    at ShortUrlService.createShortUrl (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\shortUrlService.ts:30:17)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at ShortUrlController.createShortUrl (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\shortUrlController.ts:23:9)"}
+{"level":30,"time":"2026-06-23T12:46:46.768Z","pid":19152,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/shorten","ip":"::1"}
+{"level":50,"time":"2026-06-23T12:46:46.989Z","pid":19152,"hostname":"SITPC0423","type":"ERROR","method":"POST","url":"/shorten","ip":"::1","statusCode":409,"message":"Short URL already exists for this URL","stack":"Error: Short URL already exists for this URL\n    at ShortUrlService.createShortUrl (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\service\\shortUrlService.ts:30:17)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at ShortUrlController.createShortUrl (C:\\Users\\sit423\\Desktop\\node task\\ts backend\\src\\controller\\shortUrlController.ts:23:9)"}
+{"level":30,"time":"2026-06-23T12:46:53.205Z","pid":19152,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-23T12:47:00.149Z","pid":19152,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}

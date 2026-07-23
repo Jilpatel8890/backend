@@ -1,0 +1,14 @@
+{"level":30,"time":"2026-07-01T08:46:26.287Z","pid":19316,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-07-01T08:46:32.112Z","pid":19316,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-07-01T08:46:32.124Z","pid":19316,"hostname":"SITPC0423","module":"audit","action":"LOGIN","userId":1,"status":"SUCCESS","ip":"::1","method":"POST","url":"/auth/login","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-07-01T08:47:07.653Z","pid":19316,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/refresh-token","ip":"::1"}
+{"level":30,"time":"2026-07-01T08:47:07.723Z","pid":19316,"hostname":"SITPC0423","module":"audit","action":"POST /auth/refresh-token","userId":1,"status":"SUCCESS","ip":"::1","method":"POST","url":"/auth/refresh-token","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-07-01T08:47:26.242Z","pid":19316,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions/16","ip":"::1"}
+{"level":30,"time":"2026-07-01T08:47:26.243Z","pid":19316,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions/16"}
+{"level":30,"time":"2026-07-01T08:47:26.318Z","pid":19316,"hostname":"SITPC0423","module":"audit","action":"GET_PERMISSION","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions/16","metadata":{"statusCode":200,"query":{},"params":{"id":"16"}}}
+{"level":30,"time":"2026-07-01T08:47:33.599Z","pid":19316,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions","ip":"::1"}
+{"level":30,"time":"2026-07-01T08:47:33.599Z","pid":19316,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions"}
+{"level":30,"time":"2026-07-01T08:47:33.612Z","pid":19316,"hostname":"SITPC0423","module":"audit","action":"GET_PERMISSIONS","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-07-01T08:47:56.898Z","pid":19316,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/profile","ip":"::1"}
+{"level":30,"time":"2026-07-01T08:47:56.899Z","pid":19316,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/profile"}
+{"level":30,"time":"2026-07-01T08:47:56.962Z","pid":19316,"hostname":"SITPC0423","module":"audit","action":"GET_PROFILE","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/profile","metadata":{"statusCode":200,"query":{},"params":{}}}

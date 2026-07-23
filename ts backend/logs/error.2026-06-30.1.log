@@ -1,0 +1,3 @@
+{"level":50,"time":"2026-06-30T09:34:28.485Z","pid":12784,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"PUT","url":"/profile/","ip":"::1"}
+{"level":50,"time":"2026-06-30T09:34:41.804Z","pid":12784,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/audit-logs?search=POST","ip":"::1"}
+{"level":50,"time":"2026-06-30T10:07:37.195Z","pid":14176,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"DELETE","url":"/modules/11","ip":"::1"}

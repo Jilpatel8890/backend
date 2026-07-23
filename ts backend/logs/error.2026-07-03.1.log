@@ -1,0 +1,10 @@
+{"level":50,"time":"2026-07-03T04:44:36.486Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.597Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.678Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.761Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.828Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.902Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.980Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:37.075Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:37.119Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:37.199Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}

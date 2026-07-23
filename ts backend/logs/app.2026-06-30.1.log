@@ -1,0 +1,124 @@
+{"level":30,"time":"2026-06-30T05:03:15.844Z","pid":16360,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/login","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:03:22.426Z","pid":16360,"hostname":"SITPC0423","module":"auth","event":"OTP_GENERATED","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-30T05:03:22.435Z","pid":16360,"hostname":"SITPC0423","module":"audit","action":"POST /auth/login","userId":1,"status":"SUCCESS","ip":"::1","method":"POST","url":"/auth/login","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T05:03:44.487Z","pid":16360,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/verify-otp","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:03:44.637Z","pid":16360,"hostname":"SITPC0423","module":"auth","event":"LOGIN_SUCCESS","userId":1,"email":"jilpat001@gmail.com"}
+{"level":30,"time":"2026-06-30T05:03:44.641Z","pid":16360,"hostname":"SITPC0423","module":"audit","action":"POST /auth/verify-otp","userId":1,"status":"SUCCESS","ip":"::1","method":"POST","url":"/auth/verify-otp","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T05:04:23.306Z","pid":16360,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:04:23.308Z","pid":16360,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs"}
+{"level":30,"time":"2026-06-30T05:06:23.364Z","pid":16360,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs/page=1&limit=5","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:07:03.565Z","pid":16360,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs/page=1&limit=2","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:07:21.197Z","pid":16360,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs/page=1&limit=2","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:08:15.879Z","pid":16360,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?page=1&limit=5","ip":"::1"}
+{"level":40,"time":"2026-06-30T05:08:15.879Z","pid":16360,"hostname":"SITPC0423","module":"auth","event":"AUTH_FAILED","reason":"AUTH_HEADER_MISSING","ip":"::1","method":"GET","url":"/audit-logs?page=1&limit=5"}
+{"level":30,"time":"2026-06-30T05:08:26.349Z","pid":16360,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?page=1&limit=5","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:08:26.350Z","pid":16360,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?page=1&limit=5"}
+{"level":30,"time":"2026-06-30T05:09:09.991Z","pid":6776,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?page=1&limit=5","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:09:09.995Z","pid":6776,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?page=1&limit=5"}
+{"level":30,"time":"2026-06-30T05:09:50.013Z","pid":6776,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?page=1&limit=5&search=error","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:09:50.014Z","pid":6776,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?page=1&limit=5&search=error"}
+{"level":30,"time":"2026-06-30T05:10:11.531Z","pid":6776,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?search=error","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:10:11.531Z","pid":6776,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?search=error"}
+{"level":30,"time":"2026-06-30T05:10:44.459Z","pid":6776,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?search=FAILURE","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:10:44.459Z","pid":6776,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?search=FAILURE"}
+{"level":30,"time":"2026-06-30T05:10:47.711Z","pid":6776,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?search=FAIL","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:10:47.712Z","pid":6776,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?search=FAIL"}
+{"level":30,"time":"2026-06-30T05:11:49.069Z","pid":6776,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?isVerified=true","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:11:49.069Z","pid":6776,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?isVerified=true"}
+{"level":30,"time":"2026-06-30T05:11:49.196Z","pid":6776,"hostname":"SITPC0423","module":"audit","action":"GET /users?isVerified=true","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/users?isVerified=true","metadata":{"statusCode":200,"query":{"isVerified":"true"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:16:52.269Z","pid":3764,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?isVerified=true","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:16:52.272Z","pid":3764,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/users?isVerified=true"}
+{"level":30,"time":"2026-06-30T05:16:52.285Z","pid":3764,"hostname":"SITPC0423","module":"audit","action":"GET /users?isVerified=true","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/users?isVerified=true","metadata":{"statusCode":200,"query":{"isVerified":"true"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:17:20.720Z","pid":3764,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:17:20.721Z","pid":3764,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs"}
+{"level":30,"time":"2026-06-30T05:17:40.928Z","pid":3764,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?search=refresh-token","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:17:40.928Z","pid":3764,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?search=refresh-token"}
+{"level":30,"time":"2026-06-30T05:17:53.250Z","pid":3764,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?search=SUCC","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:17:53.251Z","pid":3764,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?search=SUCC"}
+{"level":30,"time":"2026-06-30T05:18:00.294Z","pid":3764,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?search=","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:18:00.294Z","pid":3764,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?search="}
+{"level":30,"time":"2026-06-30T05:18:14.082Z","pid":3764,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?search=POST","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:18:14.083Z","pid":3764,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"roleId":1,"method":"GET","url":"/audit-logs?search=POST"}
+{"level":30,"time":"2026-06-30T05:36:49.768Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/refresh-token","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:36:49.937Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"POST /auth/refresh-token","userId":1,"status":"SUCCESS","ip":"::1","method":"POST","url":"/auth/refresh-token","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T05:37:31.870Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:37:31.871Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/modules"}
+{"level":30,"time":"2026-06-30T05:37:31.939Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /modules","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/modules","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T05:38:13.768Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/modules","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:38:13.768Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"POST","url":"/modules"}
+{"level":30,"time":"2026-06-30T05:38:13.834Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"CREATE_MODULE","moduleId":11,"moduleName":"Prodcuts"}
+{"level":30,"time":"2026-06-30T05:38:13.835Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"POST /modules","userId":1,"status":"SUCCESS","ip":"::1","method":"POST","url":"/modules","metadata":{"statusCode":201,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T05:38:43.103Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:38:43.104Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions"}
+{"level":30,"time":"2026-06-30T05:38:43.174Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /permissions","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T05:38:53.300Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions?search%20=prod","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:38:53.301Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions?search%20=prod"}
+{"level":30,"time":"2026-06-30T05:38:53.314Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /permissions?search%20=prod","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions?search%20=prod","metadata":{"statusCode":200,"query":{"search ":"prod"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:39:07.352Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions?search%20=prod&moduleId=11","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:39:07.352Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions?search%20=prod&moduleId=11"}
+{"level":30,"time":"2026-06-30T05:39:07.421Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /permissions?search%20=prod&moduleId=11","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions?search%20=prod&moduleId=11","metadata":{"statusCode":200,"query":{"search ":"prod","moduleId":"11"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:39:22.835Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions?search=prod","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:39:22.836Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions?search=prod"}
+{"level":30,"time":"2026-06-30T05:39:22.920Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /permissions?search=prod","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions?search=prod","metadata":{"statusCode":200,"query":{"search":"prod"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:39:31.274Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:39:31.274Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions"}
+{"level":30,"time":"2026-06-30T05:39:31.284Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /permissions","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T05:40:55.778Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions?search=Admin","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:40:55.778Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions?search=Admin"}
+{"level":30,"time":"2026-06-30T05:40:55.869Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /permissions?search=Admin","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions?search=Admin","metadata":{"statusCode":200,"query":{"search":"Admin"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:42:51.327Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules?sortby=createdAt","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:42:51.328Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/modules?sortby=createdAt"}
+{"level":30,"time":"2026-06-30T05:42:51.395Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /modules?sortby=createdAt","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/modules?sortby=createdAt","metadata":{"statusCode":200,"query":{"sortby":"createdAt"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:43:11.850Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules?sortby=createdAt&order=desc","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:43:11.851Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/modules?sortby=createdAt&order=desc"}
+{"level":30,"time":"2026-06-30T05:43:11.918Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /modules?sortby=createdAt&order=desc","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/modules?sortby=createdAt&order=desc","metadata":{"statusCode":200,"query":{"sortby":"createdAt","order":"desc"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:43:39.222Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules?sortby=name&order=desc","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:43:39.222Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/modules?sortby=name&order=desc"}
+{"level":30,"time":"2026-06-30T05:43:39.288Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /modules?sortby=name&order=desc","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/modules?sortby=name&order=desc","metadata":{"statusCode":200,"query":{"sortby":"name","order":"desc"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:44:11.057Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules?sortby=name&sortorder=desc","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:44:11.058Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/modules?sortby=name&sortorder=desc"}
+{"level":30,"time":"2026-06-30T05:44:11.114Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /modules?sortby=name&sortorder=desc","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/modules?sortby=name&sortorder=desc","metadata":{"statusCode":200,"query":{"sortby":"name","sortorder":"desc"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:44:25.772Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules?sortby=createdAt&sortorder=desc","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:44:25.772Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/modules?sortby=createdAt&sortorder=desc"}
+{"level":30,"time":"2026-06-30T05:44:25.828Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /modules?sortby=createdAt&sortorder=desc","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/modules?sortby=createdAt&sortorder=desc","metadata":{"statusCode":200,"query":{"sortby":"createdAt","sortorder":"desc"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:44:48.358Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/modules?sortby=createdAt&sortOrder=DESC","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:44:48.358Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/modules?sortby=createdAt&sortOrder=DESC"}
+{"level":30,"time":"2026-06-30T05:44:48.416Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"GET /modules?sortby=createdAt&sortOrder=DESC","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/modules?sortby=createdAt&sortOrder=DESC","metadata":{"statusCode":200,"query":{"sortby":"createdAt","sortOrder":"DESC"},"params":{}}}
+{"level":30,"time":"2026-06-30T05:48:08.977Z","pid":13076,"hostname":"SITPC0423","type":"REQUEST","method":"PUT","url":"/profile/","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:48:08.978Z","pid":13076,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"PUT","url":"/profile/"}
+{"level":30,"time":"2026-06-30T05:48:08.999Z","pid":13076,"hostname":"SITPC0423","module":"audit","action":"PUT /profile/","userId":1,"status":"FAILURE","ip":"::1","method":"PUT","url":"/profile/","metadata":{"statusCode":400,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T05:48:32.102Z","pid":15852,"hostname":"SITPC0423","type":"REQUEST","method":"PUT","url":"/profile/","ip":"::1"}
+{"level":30,"time":"2026-06-30T05:48:32.106Z","pid":15852,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"PUT","url":"/profile/"}
+{"level":30,"time":"2026-06-30T05:48:36.428Z","pid":15852,"hostname":"SITPC0423","module":"profile","event":"PROFILE_IMAGE_UPLOADED","userId":1}
+{"level":30,"time":"2026-06-30T05:48:36.445Z","pid":15852,"hostname":"SITPC0423","module":"profile","event":"PROFILE_UPDATED","userId":1}
+{"level":30,"time":"2026-06-30T05:48:36.448Z","pid":15852,"hostname":"SITPC0423","module":"audit","action":"PUT /profile/","userId":1,"status":"SUCCESS","ip":"::1","method":"PUT","url":"/profile/","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T09:34:28.480Z","pid":12784,"hostname":"SITPC0423","type":"REQUEST","method":"PUT","url":"/profile/","ip":"::1"}
+{"level":50,"time":"2026-06-30T09:34:28.485Z","pid":12784,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"PUT","url":"/profile/","ip":"::1"}
+{"level":30,"time":"2026-06-30T09:34:28.491Z","pid":12784,"hostname":"SITPC0423","module":"audit","action":"UPDATE_PROFILE","status":"FAILURE","ip":"::1","method":"PUT","url":"/profile/","metadata":{"statusCode":401,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T09:34:41.803Z","pid":12784,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/audit-logs?search=POST","ip":"::1"}
+{"level":50,"time":"2026-06-30T09:34:41.804Z","pid":12784,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/audit-logs?search=POST","ip":"::1"}
+{"level":30,"time":"2026-06-30T10:06:59.279Z","pid":14176,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/refresh-token","ip":"::1"}
+{"level":30,"time":"2026-06-30T10:06:59.297Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"POST /auth/refresh-token","userId":1,"status":"SUCCESS","ip":"::1","method":"POST","url":"/auth/refresh-token","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T10:07:37.194Z","pid":14176,"hostname":"SITPC0423","type":"REQUEST","method":"DELETE","url":"/modules/11","ip":"::1"}
+{"level":50,"time":"2026-06-30T10:07:37.195Z","pid":14176,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"DELETE","url":"/modules/11","ip":"::1"}
+{"level":30,"time":"2026-06-30T10:07:37.197Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"DELETE_MODULE","status":"FAILURE","ip":"::1","method":"DELETE","url":"/modules/11","metadata":{"statusCode":401,"query":{},"params":{"id":"11"}}}
+{"level":30,"time":"2026-06-30T10:07:42.922Z","pid":14176,"hostname":"SITPC0423","type":"REQUEST","method":"DELETE","url":"/modules/11","ip":"::1"}
+{"level":30,"time":"2026-06-30T10:07:42.922Z","pid":14176,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"DELETE","url":"/modules/11"}
+{"level":30,"time":"2026-06-30T10:07:42.932Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"DELETE_MODULE","moduleId":11,"moduleName":"Prodcuts"}
+{"level":30,"time":"2026-06-30T10:07:42.940Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"DELETE_MODULE","userId":1,"status":"SUCCESS","ip":"::1","method":"DELETE","url":"/modules/11","metadata":{"statusCode":200,"query":{},"params":{"id":"11"}}}
+{"level":30,"time":"2026-06-30T10:07:48.387Z","pid":14176,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/modules","ip":"::1"}
+{"level":30,"time":"2026-06-30T10:07:48.388Z","pid":14176,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"POST","url":"/modules"}
+{"level":30,"time":"2026-06-30T10:07:48.403Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"CREATE_MODULE","moduleId":12,"moduleName":"Prodcuts"}
+{"level":30,"time":"2026-06-30T10:07:48.404Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"CREATE_MODULE","userId":1,"status":"SUCCESS","ip":"::1","method":"POST","url":"/modules","metadata":{"statusCode":201,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T10:07:56.930Z","pid":14176,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions?so=11","ip":"::1"}
+{"level":30,"time":"2026-06-30T10:07:56.931Z","pid":14176,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions?so=11"}
+{"level":30,"time":"2026-06-30T10:07:56.951Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"GET_PERMISSIONS","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions?so=11","metadata":{"statusCode":200,"query":{"so":"11"},"params":{}}}
+{"level":30,"time":"2026-06-30T10:08:03.781Z","pid":14176,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions","ip":"::1"}
+{"level":30,"time":"2026-06-30T10:08:03.782Z","pid":14176,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions"}
+{"level":30,"time":"2026-06-30T10:08:03.793Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"GET_PERMISSIONS","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T10:12:08.133Z","pid":14176,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions","ip":"::1"}
+{"level":30,"time":"2026-06-30T10:12:08.133Z","pid":14176,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions"}
+{"level":30,"time":"2026-06-30T10:12:08.205Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"GET_PERMISSIONS","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions","metadata":{"statusCode":200,"query":{},"params":{}}}
+{"level":30,"time":"2026-06-30T10:12:23.596Z","pid":14176,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/permissions/16","ip":"::1"}
+{"level":30,"time":"2026-06-30T10:12:23.596Z","pid":14176,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/permissions/16"}
+{"level":30,"time":"2026-06-30T10:12:23.663Z","pid":14176,"hostname":"SITPC0423","module":"audit","action":"GET_PERMISSION","userId":1,"status":"SUCCESS","ip":"::1","method":"GET","url":"/permissions/16","metadata":{"statusCode":200,"query":{},"params":{"id":"16"}}}

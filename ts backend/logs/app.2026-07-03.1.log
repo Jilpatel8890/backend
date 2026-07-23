@@ -1,0 +1,23 @@
+{"level":30,"time":"2026-07-03T04:43:48.192Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"POST","url":"/auth/refresh-token","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:14.172Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:14.174Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_SUCCESS","userId":1,"method":"GET","url":"/users"}
+{"level":30,"time":"2026-07-03T04:44:36.484Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.486Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:36.596Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.597Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:36.674Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.678Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:36.758Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.761Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:36.827Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.828Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:36.898Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.902Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:36.979Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:36.980Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:37.073Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:37.075Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:37.116Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:37.119Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":30,"time":"2026-07-03T04:44:37.197Z","pid":3756,"hostname":"SITPC0423","type":"REQUEST","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
+{"level":50,"time":"2026-07-03T04:44:37.199Z","pid":3756,"hostname":"SITPC0423","module":"auth","event":"AUTH_ERROR","message":"jwt expired","method":"GET","url":"/users?page=1&limit=5&sortby=roleId","ip":"::1"}
